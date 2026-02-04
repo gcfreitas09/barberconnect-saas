@@ -1,0 +1,17 @@
+
+{
+  "name": "BarberConnect SaaS - Gestão de Elite",
+  "short_name": "BarberConnect",
+  "description": "Plataforma completa de gestão financeira e agendamentos para barbearias modernas. Transforme sua unidade em um negócio escalável.",
+  "version": "1.0.0",
+  "author": "Guilherme Santiago",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "categories": [
+    "Business",
+    "Management",
+    "Finance"
+  ]
+}
