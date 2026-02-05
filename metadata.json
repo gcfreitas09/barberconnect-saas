@@ -1,0 +1,5 @@
+{
+  "name": "BarberConnect SaaS",
+  "description": "A mini-SaaS platform connecting customers with barbershops. Features distinct portals for professionals to manage appointments and customers to book slots.",
+  "requestFramePermissions": []
+}
